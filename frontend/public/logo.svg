@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 475" role="img">
+  <title>Lombricero</title>
+  <circle cx="340" cy="202" r="166" fill="#1F5C3F"/>
+  <path d="M 319 244 C 317 270 317 310 319 340 C 320 354 324 365 330 372 Q 340 379 350 372 C 356 365 360 354 361 340 C 363 310 363 270 361 244 Z" fill="#F4A8B4"/>
+  <path d="M 318 270 Q 340 265 362 270" fill="none" stroke="#D4788A" stroke-width="2"/>
+  <path d="M 318 296 Q 340 291 362 296" fill="none" stroke="#D4788A" stroke-width="2"/>
+  <path d="M 318 322 Q 340 317 362 322" fill="none" stroke="#D4788A" stroke-width="2"/>
+  <path d="M 318 348 Q 340 343 362 348" fill="none" stroke="#D4788A" stroke-width="2"/>
+  <circle cx="340" cy="163" r="86" fill="#F4A8B4"/>
+  <rect x="273" y="144" width="60" height="34" rx="17" fill="#1F5C3F"/>
+  <rect x="347" y="144" width="60" height="34" rx="17" fill="#1F5C3F"/>
+  <rect x="333" y="153" width="14" height="12" rx="5" fill="#1F5C3F"/>
+  <line x1="273" y1="161" x2="253" y2="165" stroke="#1F5C3F" stroke-width="5" stroke-linecap="round"/>
+  <line x1="407" y1="161" x2="428" y2="165" stroke="#1F5C3F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 281 150 L 298 150" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 355 150 L 372 150" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 308 196 Q 340 224 372 196" fill="none" stroke="#1F5C3F" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="340" cy="202" r="166" fill="none" stroke="#F7F3EC" stroke-width="5"/>
+</svg>

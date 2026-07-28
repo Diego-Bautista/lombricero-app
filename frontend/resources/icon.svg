@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- Fondo verde -->
+  <rect width="1000" height="1000" fill="#1F5C3F"/>
+  <!-- Círculo crema -->
+  <circle cx="500" cy="500" r="440" fill="#1F5C3F"/>
+  <!-- Cuerpo rosado (cilindro delgado) -->
+  <path d="M 468 580 C 462 640 462 720 466 790 C 468 830 478 858 490 872 Q 500 882 510 872 C 522 858 532 830 534 790 C 538 720 538 640 532 580 Z" fill="#F4A8B4"/>
+  <!-- Anillos uniformes -->
+  <path d="M 464 648 Q 500 638 536 648" fill="none" stroke="#D4788A" stroke-width="5"/>
+  <path d="M 463 712 Q 500 702 537 712" fill="none" stroke="#D4788A" stroke-width="5"/>
+  <path d="M 463 776 Q 500 766 537 776" fill="none" stroke="#D4788A" stroke-width="5"/>
+  <path d="M 465 832 Q 500 822 535 832" fill="none" stroke="#D4788A" stroke-width="4"/>
+  <!-- Cabeza rosada -->
+  <circle cx="500" cy="460" r="210" fill="#F4A8B4"/>
+  <!-- Lentes izquierda -->
+  <rect x="288" y="398" width="168" height="90" rx="45" fill="#1F5C3F"/>
+  <!-- Lentes derecha -->
+  <rect x="544" y="398" width="168" height="90" rx="45" fill="#1F5C3F"/>
+  <!-- Puente -->
+  <rect x="456" y="422" width="88" height="34" rx="14" fill="#1F5C3F"/>
+  <!-- Patillas -->
+  <line x1="288" y1="442" x2="238" y2="452" stroke="#1F5C3F" stroke-width="18" stroke-linecap="round"/>
+  <line x1="712" y1="442" x2="768" y2="452" stroke="#1F5C3F" stroke-width="18" stroke-linecap="round"/>
+  <!-- Brillo lentes -->
+  <path d="M 308 414 L 364 414" stroke="white" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 564 414 L 620 414" stroke="white" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+  <!-- Sonrisa -->
+  <path d="M 388 518 Q 500 590 612 518" fill="none" stroke="#1F5C3F" stroke-width="18" stroke-linecap="round"/>
+  <!-- Borde círculo -->
+  <circle cx="500" cy="500" r="440" fill="none" stroke="#F7F3EC" stroke-width="14"/>
+</svg>

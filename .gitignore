@@ -1,0 +1,28 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/api/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Node
+frontend/node_modules/
+frontend/dist-micro/
+frontend/dist-pwa/
+frontend/dist/
+frontend/android/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Claude Code internal
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

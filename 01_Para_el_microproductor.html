@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lo que puedes ganar con tus lombrices</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#1F5C3F; --verde2:#3D8361; --tierra:#C8643C; --crema:#F7F3EC;
+    --tinta:#262420; --suave:#5A574E; --linea:#E4DCCD;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Instrument Sans',sans-serif;background:#e9e3d6;color:var(--tinta);
+       line-height:1.45;padding:24px}
+  .hoja{max-width:820px;margin:0 auto;background:var(--crema);border-radius:18px;
+        overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.12)}
+  .top{background:var(--verde);color:#fff;padding:34px 36px}
+  .marca{font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.85;font-weight:600}
+  h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:38px;
+     line-height:1.05;margin-top:8px}
+  .sub{font-size:19px;margin-top:12px;opacity:.95}
+  .cuerpo{padding:32px 36px}
+  .titulo2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;
+           color:var(--verde);margin:6px 0 16px}
+  .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .card{background:#fff;border:2px solid var(--linea);border-radius:14px;padding:18px 16px;text-align:center}
+  .ico{font-size:46px;line-height:1}
+  .card .qse{font-size:18px;font-weight:600;margin-top:8px}
+  .card .peq{font-size:14px;color:var(--suave);margin-top:2px}
+  .precio{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;
+          color:var(--tierra);margin-top:10px}
+  .precio span{font-size:15px;color:var(--suave);font-weight:500;display:block}
+  .total{background:var(--verde2);color:#fff;border-radius:16px;padding:26px 28px;margin-top:26px;
+         display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+  .total .big{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:54px;line-height:1}
+  .total .txt{flex:1;min-width:220px;font-size:18px}
+  .desglose{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .chip{background:rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;font-size:15px}
+  .nota{background:#fff7ee;border-left:5px solid var(--tierra);border-radius:10px;
+        padding:14px 18px;margin-top:18px;font-size:16px}
+  .garantia{background:var(--verde);color:#fff;border-radius:14px;padding:20px 24px;margin-top:20px;
+            font-size:19px;font-weight:600;text-align:center}
+  .mas{margin-top:30px}
+  .pasos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:6px}
+  .paso{background:#fff;border:2px solid var(--linea);border-radius:14px;padding:18px 16px;text-align:center}
+  .paso .ico{font-size:38px}
+  .paso .p{font-size:16px;font-weight:600;margin-top:8px}
+  .paso .q{font-size:14px;color:var(--suave);margin-top:3px}
+  .pie{background:var(--verde);color:#fff;padding:22px 36px;font-size:17px;display:flex;
+       align-items:center;gap:14px;flex-wrap:wrap}
+  .pie .ico{font-size:34px}
+  @media (max-width:680px){.cards,.pasos{grid-template-columns:1fr}h1{font-size:30px}.total .big{font-size:42px}}
+  @media print{body{background:#fff;padding:0}.hoja{box-shadow:none;border-radius:0;max-width:100%}@page{size:A4;margin:10mm}}
+</style>
+</head>
+<body>
+<div class="hoja">
+  <div class="top">
+    <div class="marca">WormPool · Lombricero El Guayabo</div>
+    <h1>Lo que puedes ganar con tus lombrices</h1>
+    <div class="sub">Tú cuidas la cama. Nosotros te compramos todo lo que produce.</div>
+  </div>
+
+  <div class="cuerpo">
+    <div class="titulo2">Te pagamos por las 3 cosas que produce tu cama</div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">🌱</div>
+        <div class="qse">Humus</div>
+        <div class="peq">El abono sólido</div>
+        <div class="precio">$0,05<span>por cada kilo</span></div>
+      </div>
+      <div class="card">
+        <div class="ico">💧</div>
+        <div class="qse">Abono líquido</div>
+        <div class="peq">El lixiviado</div>
+        <div class="precio">$0,25<span>por cada litro</span></div>
+      </div>
+      <div class="card">
+        <div class="ico">🪱</div>
+        <div class="qse">Lombrices</div>
+        <div class="peq">Mínimo 100 por kilo</div>
+        <div class="precio">$2,00<span>por cada kilo</span></div>
+      </div>
+    </div>
+
+    <div class="total">
+      <div class="big">$116</div>
+      <div class="txt">
+        Una cama bien cuidada puede darte <strong>alrededor de $116 cada mes</strong>.
+        <div class="desglose">
+          <span class="chip">💧🌱 Abono: $49 al mes</span>
+          <span class="chip">🪱 Lombrices: hasta $67 más</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nota">
+      📅 <strong>Esto crece con el tiempo.</strong> Depende del tamaño de tu cama y de cuidarla bien.
+      La primera cosecha grande llega a los <strong>4 a 6 meses</strong>. Al principio es menos y va subiendo.
+    </div>
+
+    <div class="garantia">
+      ✅ Te garantizamos un <strong>precio mínimo</strong> por todo lo que entregues con buena calidad.
+    </div>
+
+    <div class="mas">
+      <div class="titulo2">Cómo ganar más</div>
+      <div class="pasos">
+        <div class="paso">
+          <div class="ico">⭐</div>
+          <div class="p">Buena calidad</div>
+          <div class="q">Humus maduro, ni muy seco ni muy mojado → pagamos un extra</div>
+        </div>
+        <div class="paso">
+          <div class="ico">📦</div>
+          <div class="p">Más cantidad</div>
+          <div class="q">Mientras más entregues de una vez, mejor te pagamos</div>
+        </div>
+        <div class="paso">
+          <div class="ico">🪱</div>
+          <div class="p">Lombrices sanas</div>
+          <div class="q">Con 100 o más por kilo → mejor pago</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pie">
+    <div class="ico">🤝</div>
+    <div>No estás solo. Un técnico te visita, te enseña y te ayuda cuando lo necesites.</div>
+  </div>
+</div>
+</body>
+</html>

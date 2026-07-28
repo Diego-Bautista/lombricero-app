@@ -1,0 +1,81 @@
+{
+  "_lee_esto": "Lecciones del modulo 'Aprender'. Edita el texto, agrega o quita lecciones y pasos. La app las muestra como tarjetas grandes; si activas audio, lee en voz alta el objetivo y cada paso. Mantenlo corto y con verbos de accion. Los campos _ son comentarios.",
+  "version": "2026-06",
+
+  "lecciones": [
+    {
+      "id": "porque-gano",
+      "icono": "money",
+      "titulo": "Por que las lombrices dan dinero",
+      "objetivo": "Entender que produces 3 cosas que el proyecto te compra.",
+      "pasos": [
+        { "texto": "Las lombrices comen tus restos de comida y los convierten en abono." },
+        { "texto": "De una cama sacas 3 cosas: abono solido (humus), abono liquido y mas lombrices." },
+        { "texto": "El proyecto te compra las 3. Mientras mejor cuides, mas ganas." }
+      ],
+      "senal_ok": "Si tu cama tiene lombrices moviendose y huele a tierra, vas bien."
+    },
+    {
+      "id": "que-comen",
+      "icono": "apple",
+      "titulo": "Que les doy de comer",
+      "objetivo": "Saber que restos si y cuales no.",
+      "pasos": [
+        { "tipo": "si",  "texto": "SI: cascaras de frutas y verduras, restos de cafe, estiercol viejo de vaca o caballo, carton sin tinta." },
+        { "tipo": "no",  "texto": "NO: limon y pina (muy acidos), cebolla, ajo, carne, leche, aceite, sal." },
+        { "texto": "Deja los restos juntos 15 a 30 dias antes de darlos. Asi no se calientan y matan las lombrices." }
+      ],
+      "cuidado": "El alimento muy fresco se calienta y mata las lombrices. Dejalo reposar primero."
+    },
+    {
+      "id": "como-alimentar",
+      "icono": "spoon",
+      "titulo": "Como alimentar la cama",
+      "objetivo": "Darles la comida sin tapar las lombrices.",
+      "pasos": [
+        { "texto": "Pon una capa fina, del grueso de un dedo (3 a 5 cm)." },
+        { "texto": "No las entierres con mucha comida de golpe." },
+        { "texto": "Vuelve a alimentar cuando la comida anterior ya este casi convertida en tierra." }
+      ],
+      "senal_ok": "La comida de antes ya casi no se reconoce: hora de darles mas."
+    },
+    {
+      "id": "cuidar-cama",
+      "icono": "shield",
+      "titulo": "Cuidar la cama todos los dias",
+      "objetivo": "Mantener la cama humeda, fresca y protegida.",
+      "pasos": [
+        { "texto": "Humedad: agarra un punado y aprietalo. Debe soltar 1 o 2 gotitas, no chorrear. Si esta seco, mojala poquito." },
+        { "texto": "Sombra: nunca al sol directo. El calor fuerte mata las lombrices." },
+        { "texto": "Protege de gallinas, aves y ratones con una malla o tapa." }
+      ],
+      "cuidado": "Si ves lombrices subiendo por las paredes para escapar, algo anda mal: revisa humedad y deja de alimentar unos dias."
+    },
+    {
+      "id": "cosechar",
+      "icono": "basket",
+      "titulo": "Sacar el abono (cosechar)",
+      "objetivo": "Cosechar el humus sin perder las lombrices.",
+      "pasos": [
+        { "texto": "El humus esta listo cuando se ve oscuro y parejo, como tierra, sin restos de comida (2 a 3 meses)." },
+        { "texto": "Deja de poner comida en un lado y pon comida fresca en el otro." },
+        { "texto": "En unos dias las lombrices se pasan al lado con comida. Recoge el abono del lado vacio." },
+        { "texto": "El liquido que escurre por abajo es el abono liquido: guardalo." }
+      ],
+      "senal_ok": "Abono oscuro, suelto y con olor a tierra de monte: esta listo."
+    },
+    {
+      "id": "problemas",
+      "icono": "warning",
+      "titulo": "Si algo sale mal",
+      "objetivo": "Reconocer la senal y que hacer.",
+      "pasos": [
+        { "texto": "Lombrices se quieren escapar: airea, deja de alimentar, revisa que no este muy mojada." },
+        { "texto": "Huele feo o a podrido: agrega carton seco y mueve suavecito para que entre aire." },
+        { "texto": "Se mueren muchas: busca sombra, quita la comida sospechosa y revisa el calor." },
+        { "texto": "Aparecen moscas o bichitos: estas regando o alimentando de mas, baja un poco." }
+      ],
+      "cuidado": "Cuando tengas dudas, llama a tu tecnico antes de que el problema crezca."
+    }
+  ]
+}

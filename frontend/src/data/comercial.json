@@ -1,0 +1,45 @@
+{
+  "_lee_esto": "Edita este archivo para cambiar precios, el estimado de ganancia y los productos. La app lo lee al arrancar; no hace falta tocar codigo. Los campos que empiezan con _ son comentarios.",
+  "moneda": "USD",
+  "actualizado": "2026-07",
+
+  "precios_compra_proyecto": {
+    "_comentario": "Lo que el PROYECTO PAGA al microproductor por lo que entrega. Mismo orden en que se muestran las tarjetas.",
+    "items": [
+      { "id": "humus",     "nombre": "Humus",         "subtitulo": "El abono solido",      "icono": "seedling", "precio": 0.05, "unidad": "kg" },
+      { "id": "lixiviado", "nombre": "Abono liquido",  "subtitulo": "El lixiviado",         "icono": "drop",     "precio": 0.10, "unidad": "litro" },
+      { "id": "lombrices", "nombre": "Lombrices",      "subtitulo": "Minimo 100 por kilo",  "icono": "worm",     "precio": 2.00, "unidad": "kg" }
+    ]
+  },
+
+  "estimacion_mensual": {
+    "_comentario": "Estimado de lo que puede ganar UNA cama de 20 m² bien cuidada al mes. Calculado con tarifas.ts (humus $0.05/kg, lixiviado $0.10/L, inoculo $2.00/kg). La calculadora usa tarifas.ts directamente.",
+    "total_usd": 151,
+    "desglose": [
+      { "etiqueta": "Abono (humus + liquido)", "monto": 31 },
+      { "etiqueta": "Lombrices",               "monto": 120, "prefijo": "hasta" }
+    ],
+    "nota": "Depende del tamano de tu cama y de cuidarla bien. La primera cosecha grande llega a los 4 a 6 meses. Al principio es menos y va subiendo."
+  },
+
+  "garantia": "Te garantizamos un precio minimo por todo lo que entregues con buena calidad.",
+
+  "bonos": {
+    "_comentario": "Como ganar mas. Se muestran en la seccion 'Como ganar mas' de Inicio.",
+    "items": [
+      { "icono": "star", "titulo": "Buena calidad",   "detalle": "Humus maduro, ni muy seco ni muy mojado, te pagamos un extra." },
+      { "icono": "box",  "titulo": "Mas cantidad",     "detalle": "Mientras mas entregues de una vez, mejor te pagamos." },
+      { "icono": "worm", "titulo": "Lombrices sanas",  "detalle": "Con 100 o mas por kilo, mejor pago." }
+    ]
+  },
+
+  "productos_intencion": {
+    "_comentario": "Productos del modulo 'Quiero vender / comprar'. 'dir' = direcciones permitidas (vender al proyecto, comprar al proyecto).",
+    "items": [
+      { "id": "humus",     "nombre": "Humus (abono solido)",                 "icono": "seedling", "unidad": "kg",    "dir": ["vender"] },
+      { "id": "lixiviado", "nombre": "Abono liquido (lixiviado)",            "icono": "drop",     "unidad": "litro", "dir": ["vender"] },
+      { "id": "lombrices", "nombre": "Lombrices",                            "icono": "worm",     "unidad": "kg",    "dir": ["vender", "comprar"] },
+      { "id": "inoculo",   "nombre": "Inoculo (lombriz + compost para empezar)", "icono": "sprout", "unidad": "kg", "dir": ["comprar"] }
+    ]
+  }
+}
